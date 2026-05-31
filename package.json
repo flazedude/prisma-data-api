@@ -1,0 +1,21 @@
+{
+  "name": "prisma-data-api",
+  "version": "0.1.0",
+  "description": "MVP API for Prisma Data pricing intelligence.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "pricing",
+    "api",
+    "data"
+  ],
+  "license": "UNLICENSED"
+}

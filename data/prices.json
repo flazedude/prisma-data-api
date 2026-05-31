@@ -1,0 +1,73 @@
+{
+  "products": [
+    {
+      "id": "prod_paracetamol_500mg_16",
+      "sku": "PARA-500-16",
+      "name": "Paracetamol 500mg Tablets 16 Pack",
+      "brand": "Generic",
+      "category": "Pain Relief",
+      "identifiers": {
+        "gtin": "05000123456789"
+      }
+    },
+    {
+      "id": "prod_ibuprofen_200mg_16",
+      "sku": "IBU-200-16",
+      "name": "Ibuprofen 200mg Tablets 16 Pack",
+      "brand": "Generic",
+      "category": "Pain Relief",
+      "identifiers": {
+        "gtin": "05000987654321"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "src_boots",
+      "name": "Boots",
+      "type": "retailer",
+      "region": "UK"
+    },
+    {
+      "id": "src_superdrug",
+      "name": "Superdrug",
+      "type": "retailer",
+      "region": "UK"
+    }
+  ],
+  "prices": [
+    {
+      "id": "price_001",
+      "product_id": "prod_paracetamol_500mg_16",
+      "source_id": "src_boots",
+      "price": 1.2,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "region": "UK",
+      "captured_at": "2026-05-31T09:30:00.000Z",
+      "source_url": "https://example.com/boots/paracetamol"
+    },
+    {
+      "id": "price_002",
+      "product_id": "prod_paracetamol_500mg_16",
+      "source_id": "src_superdrug",
+      "price": 1.15,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "region": "UK",
+      "captured_at": "2026-05-31T09:35:00.000Z",
+      "source_url": "https://example.com/superdrug/paracetamol"
+    },
+    {
+      "id": "price_003",
+      "product_id": "prod_ibuprofen_200mg_16",
+      "source_id": "src_boots",
+      "price": 1.65,
+      "currency": "GBP",
+      "availability": "limited",
+      "region": "UK",
+      "captured_at": "2026-05-31T09:40:00.000Z",
+      "source_url": "https://example.com/boots/ibuprofen"
+    }
+  ]
+}
